@@ -17,7 +17,7 @@ I build end-to-end machine learning projects with a focus on **rigorous validati
 
 | Project | What it does | Highlights |
 |---|---|---|
-| [**Mobile Money Fraud Detection**](https://github.com/asClement/mobile-money-fraud-detection) | End-to-end fraud detection on ~1.3M mobile money transactions | Temporal validation, leakage-safe feature engineering, graph-based features, benchmark of RF / XGBoost / LightGBM / CatBoost, SHAP explainability |
+| [**Mobile Money Fraud Detection**](https://github.com/asClement/mobile-money-fraud-detection) | Detects fraudulent transactions among ~1.3M mobile money transactions (DATATOUR 2026 data), approached as a production problem rather than a leaderboard race | Temporal validation with an automated no-future-leakage test, 14 EDA hypotheses tested statistically, benchmark of 9 models (logistic regression to LightGBM / XGBoost / CatBoost, MLP and GRU), ceiling analysis, SHAP interpretability, 8 robustness tests including adversarial camouflage. **99.7% precision on the top 0.5% of alerts** |
 | [**Financial Stress Prediction**](https://github.com/asClement/financial-stress-prediction) | Predicts which mobile money customers will face liquidity stress in the next 30 days (Zindi competition) | Score improved from 0.43 to 0.67 through temporal windowing features, peer-group robust scores (IQR-based), XGBoost with isotonic calibration, OOF stacking, and a critical error analysis |
 
 ### Academic projects (research-oriented)
@@ -33,6 +33,7 @@ I build end-to-end machine learning projects with a focus on **rigorous validati
 
 - **Language:** Python
 - **Data & ML:** pandas · NumPy · scikit-learn · XGBoost · LightGBM · CatBoost · SHAP
+- **Deep learning:** PyTorch (MLP, GRU)
 - **NLP:** NLTK · Hugging Face Datasets · PyMuPDF
 - **Medical imaging:** NIfTI / DICOM · SimpleITK · ANTsPy · TorchIO
 - **Visualization:** Matplotlib · Seaborn
@@ -42,6 +43,7 @@ I build end-to-end machine learning projects with a focus on **rigorous validati
 
 ## 📫 Contact
 
+- 💼 LinkedIn: [linkedin.com/in/clement-tetteh-assiakoley](https://www.linkedin.com/in/clement-tetteh-assiakoley)
 - 📧 Email: moiseclement.tettehsewa@gmail.com
 
 *Open to data science internships and junior roles.*
